@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Музыкальный трекер настроения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎵 Музыкальный трекер настроения</h1>
+    <p class="subtitle">Влияние музыки на настроение и работоспособность подростков</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Новая запись</h2>
+
+      <label>Настроение ДО (1–10): <span id="beforeVal">5</span></label>
+      <input type="range" id="before" min="1" max="10" value="5">
+
+      <label>Жанр музыки:</label>
+      <select id="genre">
+        <option>Lo-Fi</option>
+        <option>Классика</option>
+        <option>Поп</option>
+        <option>Рок</option>
+        <option>Хип-хоп</option>
+        <option>Электронная</option>
+      </select>
+
+      <label>Чем занимались:</label>
+      <select id="task">
+        <option>Учёба</option>
+        <option>Спорт</option>
+        <option>Отдых</option>
+        <option>Домашние дела</option>
+      </select>
+
+      <label>Настроение ПОСЛЕ (1–10): <span id="afterVal">5</span></label>
+      <input type="range" id="after" min="1" max="10" value="5">
+
+      <button id="saveBtn">💾 Сохранить запись</button>
+    </section>
+
+    <section class="card">
+      <h2>Ваша статистика</h2>
+      <div id="stats">Пока нет записей. Добавьте первую!</div>
+      <canvas id="chart" width="400" height="250"></canvas>
+      <button id="clearBtn" class="danger">🗑 Очистить все данные</button>
+    </section>
+  </main>
+
+  <script src="chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
